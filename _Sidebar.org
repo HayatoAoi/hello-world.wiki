@@ -1,0 +1,6 @@
+* sidebar1
+side
+
+** sidebar2
+bar
+
