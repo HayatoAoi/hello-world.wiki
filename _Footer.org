@@ -1,0 +1,5 @@
+* footer 1
+foo
+
+** footer 2
+ter
