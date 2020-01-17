@@ -67,7 +67,7 @@ Welcome to the hello-world wiki!
 ** links
    [[*subsection][subsection]]
 
-   [[https://github.com/Hayato-Aoi][Hayato-Aoi (Hayato-Aoi)]]
+   [[https://github.com/HayatoAoi][HayatoAoi (HayatoAoi)]]
 
 * todo, priority, tags
 
