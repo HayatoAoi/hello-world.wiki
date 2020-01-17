@@ -1,0 +1,88 @@
+Welcome to the hello-world wiki!
+#+TITLE: Test
+
+  This is new README by org-mode.
+
+* Section
+  this is section.
+
+** subsection
+   this is subsection.
+
+*** subsubsection
+    this is subsubsection.
+
+* Markup
+
+** text decoration
+
+   + *bold*
+   + /Italic/
+   + =code=
+   + +cancel+
+
+   1. one
+   2. two
+   3. three
+
+** block
+   #+BEGIN_EXAMPLE
+   This is example block
+   #+END_EXAMPLE
+
+
+   #+BEGIN_SRC c -n -r :tangle no :results output :exports both
+     #include<stdio.h>
+
+     int main(int argc, char *argv[])
+     {
+       printf("hello\n");
+       return 0;
+     }
+
+   #+END_SRC
+
+   #+BEGIN_QUOTE
+   This is quotation block
+   #+END_QUOTE
+
+
+** math formula
+
+   \begin{equation}
+   E=mc^2
+   \end{equation}
+
+   E=mc^2
+
+   \alpha \beta
+
+** table
+
+| a | b  | c   |
+|---+----+-----|
+| 1 | 2  | 3   |
+| i | ii | iii |
+
+** links
+   [[*subsection][subsection]]
+
+   [[https://github.com/Hayato-Aoi][Hayato-Aoi (Hayato-Aoi)]]
+
+* todo, priority, tags
+
+** TODO todo  <2020-01-10 金>
+
+
+** WAIT wait 
+
+** DONE done
+   CLOSED: [2020-01-10 金 03:13]
+
+** SOMEDAY someday
+   CLOSED: [2020-01-10 金 03:13]
+
+** [#A] priority
+
+** tag                                                              :PRIVATE:
+   this is private tag
